@@ -1,0 +1,13 @@
+from importlib.metadata import version
+
+libraries = [
+    "pymupdf",
+    "pandas",
+    "ollama",
+    "matplotlib",
+    "ipython",
+    "ipykernel"
+]
+
+for library in libraries:
+    print(f"{library}=={version(library)}")

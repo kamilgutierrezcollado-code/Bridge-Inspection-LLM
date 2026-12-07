@@ -1,0 +1,14 @@
+Metric,Result
+Total available chunks,240.0
+Chunks attempted,4.0
+Successful chunks,4.0
+Failed chunks,0.0
+Processing success rate (%),100.0
+Total dataset pages,477.0
+Pages successfully processed,8.0
+Dataset coverage (%),1.6771488469601679
+Total extracted findings,48.0
+Verified source quotes,24.0
+Quote verification rate (%),50.0
+Total processing time (seconds),528.6500000000001
+Average time per chunk (seconds),132.16250000000002

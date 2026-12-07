@@ -1,0 +1,5 @@
+report,start_page,end_page,processing_time,status
+stuyvesant_2022.pdf,7,8,109.72,Successful
+stuyvesant_2020.pdf,7,8,163.99,Successful
+stuyvesant_2021.pdf,11,12,200.59,Successful
+stuyvesant_2023.pdf,93,94,54.35,Successful

@@ -1,0 +1,40 @@
+
+CIV 355 - BRIDGE INSPECTION REPORT ANALYSIS
+
+MODEL INFORMATION
+-----------------
+Language Model: qwen3:4b-instruct
+Platform: Ollama
+Processing Method: Local LLM
+
+DATASET INFORMATION
+-------------------
+Total Reports: 4
+Total Pages: 477
+Total Text Chunks: 240
+
+ANALYSIS RESULTS
+----------------
+Chunks Attempted: 4
+Successful Chunks: 4
+Extracted Findings: 48
+Extracted Maintenance Records: 0
+Potential Inconsistencies: 0
+
+PERFORMANCE EVALUATION
+----------------------
+Processing Success Rate: 100.00%
+Dataset Coverage: 1.68%
+Quote Verification Rate: 50.00%
+Total Processing Time: 528.65 seconds
+Average Time per Chunk: 132.16 seconds
+
+LIMITATIONS
+-----------
+Only selected report sections were analyzed.
+Extracted findings require human verification.
+Quote similarity does not establish factual accuracy.
+Potential inconsistencies are not confirmed errors.
+
+The system is intended to assist engineers rather
+than replace professional engineering judgment.
